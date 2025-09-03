@@ -1,0 +1,173 @@
+# =========================
+# Python / FastAPI backend
+# =========================
+
+# Bytecode / artefactos de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# Distribución / empaquetado
+build/
+dist/
+wheelhouse/
+*.egg-info/
+.egg/
+.eggs/
+pip-wheel-metadata/
+
+# Instalador (pip)
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Entornos virtuales (locales)
+.venv/
+venv/
+ENV/
+env/
+.conda/
+
+# pyenv (decide si quieres fijar la versión de Python en el repo)
+#.python-version
+
+# Notebooks
+.ipynb_checkpoints/
+
+# =========================
+# Tests / calidad de código
+# =========================
+.pytest_cache/
+.hypothesis/
+.nox/
+.tox/
+
+# Cobertura
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Type checkers
+.mypy_cache/
+.pytype/
+.pyre/
+
+# Linters / formatters
+.ruff_cache/
+
+# =========================
+# Logs / runtime / tmp
+# =========================
+logs/
+*.log
+*.log.*
+*.pid
+tmp/
+temp/
+*.sqlite3
+instance/
+
+# Socket de Gunicorn (si se usa detrás de NGINX)
+gunicorn.sock
+
+# =========================
+# Bases de datos / caches
+# =========================
+
+# SQL Server (local / dumps)
+*.mdf
+*.ldf
+*.ndf
+*.bak
+*.bacpac
+*.dacpac
+
+# Redis (local)
+dump.rdb
+appendonly.aof
+appendonly.aof.*
+
+# ODBC (config locales con posibles secretos)
+odbc.ini
+odbcinst.ini
+
+# =========================
+# Secretos / llaves / env
+# =========================
+# Variables de entorno (mantén ejemplos versionados)
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# Certificados / claves (mantén ejemplos)
+*.pem
+*.crt
+*.key
+*.pfx
+*.p12
+certs/*
+!certs/.gitkeep
+!certs/README*
+!certs/*.example*
+!certs/*.sample*
+
+# =========================
+# Docker / NGINX / túneles
+# =========================
+.docker/
+docker-data/
+docker-volumes/
+
+# Archivos locales de compose (mantén docker-compose.yml principal)
+docker-compose.*.local.yml
+.docker-compose.override.yml
+!docker-compose.yml
+!Dockerfile
+!.dockerignore
+
+# NGINX (artefactos locales)
+nginx/logs/
+nginx/*.local.conf
+
+# Cloudflare Tunnel / ngrok (desarrollo)
+.cloudflared/
+.ngrok2/
+
+# =========================
+# IDE / editores
+# =========================
+# VS Code (opcional: permite recomendar extensiones desde .vscode/extensions.json)
+.vscode/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+
+# JetBrains / otros
+.idea/
+*.code-workspace
+
+# =========================
+# SO / misceláneos
+# =========================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+
+# Windows
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Archivos temporales de editor
+*.swp
+*.swo
+*~
+
+## localfiles
+project_instructions/

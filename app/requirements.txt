@@ -1,0 +1,79 @@
+# =========================
+# Runtime (API FastAPI)
+# =========================
+fastapi
+pydantic
+uvicorn
+# Gunicorn solo para Linux/macOS (no Windows)
+gunicorn
+
+# =========================
+# OpenAI SDK
+# =========================
+openai
+
+# =========================
+# Integración Softland
+# On-Prem (SQL Server via ODBC) y Core SQLAlchemy
+# Nota: requiere MS ODBC Driver 18 instalado en el SO.
+#  - Linux: msodbcsql18 + unixODBC
+#  - Windows: ODBC 18
+# =========================
+SQLAlchemy
+pyodbc
+
+# =========================
+# Cloud (API Softland vía HTTP)
+# =========================
+httpx
+requests
+
+# =========================
+# Seguridad
+#  - X-API-Key simple (MVP) → manejo propio
+#  - JWT corporativo → PyJWT
+#  - Subida de ficheros/form-data → python-multipart (si aplica)
+# =========================
+PyJWT
+python-multipart
+
+# =========================
+# Rate limiting (Redis)
+# Elige UNA de estas dos: slowapi O starlette-limiter.
+# Ambas dependen de Redis y/o limits.
+# =========================
+slowapi
+limits
+
+# =========================
+# Caché
+# fastapi-cache2 con backend Redis
+# =========================
+fastapi-cache2
+redis
+
+# =========================
+# Observabilidad
+# =========================
+structlog    # logs estructurados (alternativa: loguru)
+prometheus-client  # /metrics
+
+# (Opcional) OpenTelemetry para trazas/export OTLP
+opentelemetry-api
+opentelemetry-sdk
+opentelemetry-instrumentation-fastapi
+opentelemetry-instrumentation-logging
+opentelemetry-exporter-otlp
+
+# Serializadores rápidos para respuestas JSON
+orjson
+ujson
+
+# =========================
+# Dev / QA / Estilo
+# =========================
+pytest
+pytest-asyncio
+coverage
+ruff
+black
